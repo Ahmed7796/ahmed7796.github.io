@@ -21,7 +21,9 @@
         "Next.js",
         "TypeScript",
         "Spring Boot",
-        "PostgreSQL"
+        "PostgreSQL",
+        "Docker Compose",
+        "Redis"
       ]
     },
     {
@@ -32,7 +34,8 @@
         "Next.js",
         "PostgreSQL",
         "Python (Analytics Service)",
-        "TypeScript"
+        "TypeScript",
+        "Docker Compose"
       ]
     },
     {
@@ -45,6 +48,7 @@
         "Python (LLM Triage)",
         "TypeScript",
         "React Native (Expo)",
+        "Docker Compose",
         "Claude Code"
       ]
     }
