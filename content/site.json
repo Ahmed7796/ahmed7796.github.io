@@ -34,6 +34,19 @@
         "Python (Analytics Service)",
         "TypeScript"
       ]
+    },
+    {
+      "title": "Service Desk (Native)",
+      "description": "A mobile service desk app with AI-powered ticket triage. Users submit requests from a React Native app, and a Python LLM service reads each ticket, then suggests its category and priority so it reaches the right team faster. Built as microservices: the original ASP.NET Core ServiceDesk API, a Spring Boot service and a Python copilot service, all running together with Docker Compose.",
+      "tags": [
+        "Spring Boot",
+        ".NET Core",
+        "PostgreSQL",
+        "Python (LLM Triage)",
+        "TypeScript",
+        "React Native (Expo)",
+        "Claude Code"
+      ]
     }
   ]
 }
