@@ -23,6 +23,17 @@
         "Spring Boot",
         "PostgreSQL"
       ]
+    },
+    {
+      "title": "Ergo, Academic Records into Analytical Insights",
+      "description": "An in-progress re-make of my final year project, with a more robust tech stack, aimed to be deployed locally to different academic institutions, in order to pinpoint at-risk students, and suggest mitigation strategies.",
+      "tags": [
+        "Spring Boot",
+        "Next.js",
+        "PostgreSQL",
+        "Python (Analytics Service)",
+        "TypeScript"
+      ]
     }
   ]
 }
